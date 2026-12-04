@@ -79,7 +79,7 @@ useHead({
 
     <slot />
 
-    <CompetitionsFooter :event="event" />
+    <CompetitionsFooter :event="event" imprint="/impressum" />
   </div>
 </template>
 
