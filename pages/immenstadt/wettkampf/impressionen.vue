@@ -4,7 +4,7 @@ definePageMeta({
 });
 
 useSeoMeta({
-  title: "Wettkampf-Impressionen",
+  title: "Impressionen",
   description: "Aus dem Tobel, über die Almwiesen & hinauf zum Mittag",
 });
 

@@ -1,5 +1,6 @@
 <script setup>
-const { event, formattedDate, registration } = await useNesselwangEvent();
+const { event, location, formattedDate, registration } = await useNesselwangEvent();
+const { event: series } = await useGenericEvent();
 
 const activeModal = ref(false);
 const showNavigation = ref(false);
@@ -10,8 +11,11 @@ useSeoMeta({
 });
 
 useHead({
+  // "$headline @ $location | Fire Trail Allgäu"
   titleTemplate: (pageTitle) =>
-    [pageTitle, event.name].filter(Boolean).join(" | "),
+    [pageTitle ? `${pageTitle} @ ${location}` : location, series.name].join(
+      " | ",
+    ),
   viewport: "width=device-width, initial-scale=1, maximum-scale=1",
   charset: "utf-8",
   meta: [

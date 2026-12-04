@@ -1,6 +1,8 @@
-const eventName = "Fire Trail Immenstadt";
+const eventName = "Fire Trail Allgäu @ Immenstadt";
 
 // TODO: Datum, Ort & Tickets ergänzen, sobald sie feststehen
+export const location = "Immenstadt";
+
 export const event = {
   "@context": "https://schema.org",
   "@type": "SportsEvent",

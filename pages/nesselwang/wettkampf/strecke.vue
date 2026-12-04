@@ -4,7 +4,7 @@ definePageMeta({
 });
 
 useSeoMeta({
-  title: "Wettkampf-Strecke",
+  title: "Strecke",
   description: "Damit auch alle das Ziel finden",
 });
 </script>

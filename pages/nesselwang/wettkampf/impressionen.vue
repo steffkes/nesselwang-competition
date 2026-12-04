@@ -4,7 +4,7 @@ definePageMeta({
 });
 
 useSeoMeta({
-  title: "Wettkampf-Impressionen",
+  title: "Impressionen",
   description: "Vom Wasserfallweg, der Bayernkurve & vom Ziel",
 });
 

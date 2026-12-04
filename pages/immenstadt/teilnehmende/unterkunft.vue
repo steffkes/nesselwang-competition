@@ -4,7 +4,7 @@ definePageMeta({
 });
 
 useSeoMeta({
-  title: "Teilnehmende-Unterkunft",
+  title: "Unterkunft",
   description: "Wo ihr in Immenstadt unterkommt",
 });
 </script>

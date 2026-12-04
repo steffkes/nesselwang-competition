@@ -4,7 +4,7 @@ definePageMeta({
 });
 
 useSeoMeta({
-  title: "Wettkampf-Zeitplan",
+  title: "Zeitplan",
   description: "Was, wann & wo stattfindet",
 });
 </script>

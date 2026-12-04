@@ -2,6 +2,10 @@
 definePageMeta({
   layout: "nesselwang",
 });
+
+useSeoMeta({
+  title: "Anmeldung",
+});
 </script>
 
 <template>

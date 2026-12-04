@@ -4,7 +4,7 @@ definePageMeta({
 });
 
 useSeoMeta({
-  title: "Wettkampf-Regeln",
+  title: "Regeln",
   description: "Alles was ihr wissen müsst",
 });
 </script>

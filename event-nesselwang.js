@@ -1,4 +1,6 @@
-const eventName = "Fire Trail Nesselwang";
+const eventName = "Fire Trail Allgäu @ Nesselwang";
+
+export const location = "Nesselwang";
 
 export const event = {
   "@context": "https://schema.org",
