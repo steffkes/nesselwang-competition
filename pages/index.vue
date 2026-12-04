@@ -21,10 +21,10 @@
         <li
           style="
             background-image: url(/immenstadt/images/hero.jpg);
-            background-position: 30% 30%;
+            background-position: 52% 60%;
           "
         >
-          <a><span>Immenstadt</span></a>
+          <a href="/immenstadt"><span>Immenstadt</span></a>
         </li>
         <li
           style="
