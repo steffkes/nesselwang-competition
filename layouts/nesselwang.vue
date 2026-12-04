@@ -90,8 +90,8 @@ useHead({
             <div class="column is-3 is-half-mobile">
               <a href="/"
                 ><img
-                  src="/fire-trail-nesselwang.svg"
-                  alt="Logo Fire Trail Nesselwang"
+                  src="/fire-trail-allgaeu-logo-white.svg"
+                  alt="Logo Fire Trail Allgäu"
               /></a>
             </div>
           </div>

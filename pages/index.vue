@@ -11,7 +11,7 @@
       "
     >
       <img
-        src="/fire-trail-allgaeu-symbol.svg"
+        src="/fire-trail-allgaeu-symbol-color.svg"
         alt="Symbol Fire Trail Allgäu"
       />
     </div>
