@@ -79,7 +79,7 @@ useHead({
 
     <slot />
 
-    <CompetitionsFooter :event="event" />
+    <CompetitionsFooter :event="event" name="Fire Trail Allgäu" />
   </div>
 </template>
 

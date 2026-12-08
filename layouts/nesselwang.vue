@@ -216,7 +216,7 @@ useHead({
 
     <NesselwangPartnerGrid />
 
-    <CompetitionsFooter mail="stefan.matheis@fire-trail-nesselwang.de" />
+    <CompetitionsFooter :event="event" name="Fire Trail Allgäu" />
   </div>
 </template>
 

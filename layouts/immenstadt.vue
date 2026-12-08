@@ -212,7 +212,7 @@ useHead({
 
     <slot />
 
-    <CompetitionsFooter mail="stefan.matheis@fire-trail-allgäu.de" />
+    <CompetitionsFooter :event="event" name="Fire Trail Allgäu" />
   </div>
 </template>
 
