@@ -213,7 +213,7 @@ useHead({
 
     <CompetitionsFooter
       mail="stefan.matheis@fire-trail-allgäu.de"
-      imprint="/impressum"
+      imprint="https://www.gelungen.es/impressum"
     />
   </div>
 </template>
