@@ -1,5 +1,6 @@
 <script setup>
-const { event, location, formattedDate, registration } = await useImmenstadtEvent();
+const { event, location, formattedDate, registration } =
+  await useImmenstadtEvent();
 const { event: series } = await useGenericEvent();
 
 const activeModal = ref(false);
@@ -211,10 +212,7 @@ useHead({
 
     <slot />
 
-    <CompetitionsFooter
-      mail="stefan.matheis@fire-trail-allgäu.de"
-      imprint="https://www.gelungen.es/impressum"
-    />
+    <CompetitionsFooter mail="stefan.matheis@fire-trail-allgäu.de" />
   </div>
 </template>
 

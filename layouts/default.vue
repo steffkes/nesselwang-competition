@@ -79,10 +79,7 @@ useHead({
 
     <slot />
 
-    <CompetitionsFooter
-      :event="event"
-      imprint="https://www.gelungen.es/impressum"
-    />
+    <CompetitionsFooter :event="event" />
   </div>
 </template>
 

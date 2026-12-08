@@ -1,5 +1,6 @@
 <script setup>
-const { event, location, formattedDate, registration } = await useNesselwangEvent();
+const { event, location, formattedDate, registration } =
+  await useNesselwangEvent();
 const { event: series } = await useGenericEvent();
 
 const activeModal = ref(false);
@@ -215,10 +216,7 @@ useHead({
 
     <NesselwangPartnerGrid />
 
-    <CompetitionsFooter
-      mail="stefan.matheis@fire-trail-nesselwang.de"
-      imprint="https://www.gelungen.es/impressum"
-    />
+    <CompetitionsFooter mail="stefan.matheis@fire-trail-nesselwang.de" />
   </div>
 </template>
 
