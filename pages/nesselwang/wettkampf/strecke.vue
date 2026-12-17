@@ -14,33 +14,16 @@ useSeoMeta({
     <div class="container is-max-desktop">
       <h1 class="title">Die Strecke im Überblick</h1>
 
-      <div
+      <iframe
         class="mb-4"
-        style="
-          position: relative;
-          width: 100%;
-          height: 0px;
-          padding-bottom: 56.25%;
-        "
-      >
-        <iframe
-          allow="fullscreen"
-          allowfullscreen
-          height="100%"
-          src="https://streamable.com/e/sksaz8?autoplay=0&loop=0"
-          width="100%"
-          style="
-            border: none;
-            width: 100%;
-            height: 100%;
-            position: absolute;
-            left: 0px;
-            top: 0px;
-            overflow: hidden;
-          "
-        >
-        </iframe>
-      </div>
+        src="https://www.mapdirector.com/t/fire-trail-nesselwang-us788bn8/embed"
+        width="100%"
+        height="640"
+        style="border: 0; border-radius: 8px; display: block"
+        allow="fullscreen"
+        loading="lazy"
+        title="Fire Trail Nesselwang"
+      ></iframe>
 
       <div class="content">
         <p>
