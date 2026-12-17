@@ -14,10 +14,21 @@ useSeoMeta({
     <div class="container is-max-desktop">
       <h1 class="title">Die Strecke im Überblick</h1>
 
+      <iframe
+        class="mb-4"
+        src="https://www.mapdirector.com/t/fire-trail-immenstadt-4fscsj57/embed"
+        width="100%"
+        height="640"
+        style="border: 0; border-radius: 8px; display: block"
+        allow="fullscreen"
+        loading="lazy"
+        title="Fire Trail Immenstadt"
+      ></iframe>
+
       <div class="notification is-info is-light">
         <p>
-          Der genaue Streckenverlauf und das Höhenprofil folgen. Hier schon mal
-          ein paar Eindrücke aus dem Gelände.
+          Das Höhenprofil folgt. Hier schon mal ein paar Eindrücke aus dem
+          Gelände.
         </p>
       </div>
     </div>
