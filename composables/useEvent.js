@@ -6,6 +6,9 @@ export const useGenericEvent = async () => {
   return { registration: null, ...generic };
 };
 
+// Vom Layout "gabel" des competitions-layer erwartet
+export const useEvent = useGenericEvent;
+
 export const useNesselwangEvent = async () => {
   return { registration: null, ...nesselwang };
 };

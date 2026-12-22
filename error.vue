@@ -9,7 +9,7 @@ const handleError = () => clearError({ redirect: "/" });
 </script>
 
 <template>
-  <NuxtLayout>
+  <NuxtLayout name="gabel">
     <section class="section">
       <div class="container is-max-desktop">
         <h1 class="title">

@@ -4,6 +4,7 @@ export const event = {
   "@id": "https://www.fire-trail-allgäu.de",
   url: "https://www.fire-trail-allgäu.de",
   name: "Fire Trail Allgäu",
+  description: "Feuerwehr-Treppen- & Berglauf in Immenstadt und Nesselwang",
   organizer: {
     "@type": "Person",
     name: "Stefan Matheis",
