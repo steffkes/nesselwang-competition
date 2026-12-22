@@ -12,7 +12,7 @@ useSeoMeta({
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 class="title">Tickets</h1>
+      <PageIntro title="Tickets" />
 
       <div class="notification is-info">
         <p>Ab 05.10.2026 ist keine Anmeldung mehr möglich.</p>

@@ -12,16 +12,16 @@ useSeoMeta({
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 class="title">Was du/die Familie unternehmen kannst</h1>
-      <p class="subtitle">
-        Ein paar Ideen, was es in/um Nesselwang noch so alles gibt
-      </p>
+      <PageIntro title="Was du/die Familie unternehmen kannst"
+        >Ein paar Ideen, was es in/um Nesselwang noch so alles gibt</PageIntro
+      >
     </div>
   </section>
 
   <ImageSection
     url="/nesselwang/images/ausflugsziele/alpspitzkick.jpg"
     :position="{ x: 65 }"
+    :ratio="3 / 2"
   >
     <!-- Alpspitzbahn Nesselwang GmbH & Co. KG  -->
     <p class="title is-4">
@@ -41,6 +41,7 @@ useSeoMeta({
   <ImageSection
     url="/nesselwang/images/ausflugsziele/alpspitzcoaster.jpg"
     :position="{ x: 60 }"
+    :ratio="16 / 9"
   >
     <!-- https://www.youtube.com/watch?v=7FtgL8j-6L0 -->
     <p class="title is-4">
@@ -62,6 +63,7 @@ useSeoMeta({
   <ImageSection
     url="/nesselwang/images/ausflugsziele/alpspitzsplash.jpg"
     :position="{ x: 40 }"
+    :ratio="16 / 9"
   >
     <p class="title is-4">
       <a href="https://www.nesselwang.de/alpspitzsplash.html">AlpspitzSPLASH</a>
@@ -80,6 +82,7 @@ useSeoMeta({
   <ImageSection
     url="/nesselwang/images/ausflugsziele/alpspitz-bade-center.jpg"
     :position="{ x: 45 }"
+    :ratio="8 / 3"
   >
     <!-- https://www.youtube.com/watch?v=1o6mltqNYJQ -->
     <p class="title is-4">
@@ -102,6 +105,7 @@ useSeoMeta({
   <ImageSection
     url="/nesselwang/images/ausflugsziele/walderlebniszentrum.jpg"
     :position="{ x: 30 }"
+    :ratio="8 / 3"
   >
     <p class="title is-4">
       <a href="https://www.walderlebniszentrum.eu">Walderlebniszentrum</a>
@@ -120,6 +124,7 @@ useSeoMeta({
   <ImageSection
     url="/nesselwang/images/ausflugsziele/schloss-neuschwanstein.jpg"
     :position="{ x: 20 }"
+    :ratio="3 / 2"
   >
     <!-- Jacek Dylag @ https://unsplash.com/photos/white-and-black-castle-DcQ8dSqEosA -->
     <p class="title is-4">

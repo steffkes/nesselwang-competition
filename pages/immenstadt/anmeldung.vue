@@ -11,7 +11,7 @@ useSeoMeta({
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 class="title">Anmeldung</h1>
+      <PageIntro title="Anmeldung" />
 
       <div class="notification is-info is-light">
         <p>

@@ -12,8 +12,9 @@ useSeoMeta({
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 class="title">Wo du in Immenstadt unterkommst</h1>
-      <p class="subtitle">Übernachten rund um den Wettkampf</p>
+      <PageIntro title="Wo du in Immenstadt unterkommst"
+        >Übernachten rund um den Wettkampf</PageIntro
+      >
 
       <div class="notification is-info is-light">
         <p>Unsere Unterkunfts-Tipps für Immenstadt folgen.</p>

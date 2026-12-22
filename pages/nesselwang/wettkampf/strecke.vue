@@ -12,7 +12,7 @@ useSeoMeta({
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 class="title">Die Strecke im Überblick</h1>
+      <PageIntro title="Die Strecke im Überblick" />
 
       <iframe
         class="mb-4"

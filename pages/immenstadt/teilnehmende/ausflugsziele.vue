@@ -12,10 +12,9 @@ useSeoMeta({
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 class="title">Was du/die Familie unternehmen kannst</h1>
-      <p class="subtitle">
-        Ein paar Ideen, was es in/um Immenstadt noch so alles gibt
-      </p>
+      <PageIntro title="Was du/die Familie unternehmen kannst"
+        >Ein paar Ideen, was es in/um Immenstadt noch so alles gibt</PageIntro
+      >
     </div>
   </section>
 

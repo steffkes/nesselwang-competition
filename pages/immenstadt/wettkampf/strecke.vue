@@ -12,7 +12,7 @@ useSeoMeta({
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 class="title">Die Strecke im Überblick</h1>
+      <PageIntro title="Die Strecke im Überblick" />
 
       <iframe
         class="mb-4"
@@ -34,7 +34,11 @@ useSeoMeta({
     </div>
   </section>
 
-  <ImageSection url="/immenstadt/images/strecke/tobel.jpg" :position="{ y: 60 }">
+  <ImageSection
+    url="/immenstadt/images/strecke/tobel.jpg"
+    :position="{ y: 60 }"
+    :ratio="3 / 4"
+  >
     <p class="title is-4">Durch den Tobel</p>
     <p class="subtitle is-6">Wald, Wurzeln & Wasserfälle</p>
     <p>
@@ -43,7 +47,10 @@ useSeoMeta({
     </p>
   </ImageSection>
 
-  <ImageSection url="/immenstadt/images/strecke/alpweg.jpg" :position="{ y: 70 }">
+  <ImageSection
+    url="/immenstadt/images/strecke/alpweg.jpg"
+    :position="{ y: 70 }"
+  >
     <p class="title is-4">Raus aus dem Wald</p>
     <p class="subtitle is-6">Über Almwege nach oben</p>
     <p>

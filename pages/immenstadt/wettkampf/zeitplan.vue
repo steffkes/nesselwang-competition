@@ -12,12 +12,11 @@ useSeoMeta({
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 class="title">Der Ablauf</h1>
+      <PageIntro title="Der Ablauf" />
 
       <div class="notification is-info is-light">
         <p>
-          Der Zeitplan für den Fire Trail Immenstadt im Mai 2027 folgt in
-          Kürze.
+          Der Zeitplan für den Fire Trail Immenstadt im Mai 2027 folgt in Kürze.
         </p>
       </div>
     </div>

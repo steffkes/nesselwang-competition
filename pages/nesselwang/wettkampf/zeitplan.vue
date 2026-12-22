@@ -12,7 +12,7 @@ useSeoMeta({
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 class="title">Der Ablauf</h1>
+      <PageIntro title="Der Ablauf" />
 
       <div class="content">
         <h3>Freitag</h3>

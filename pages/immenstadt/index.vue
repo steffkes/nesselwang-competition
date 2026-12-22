@@ -8,9 +8,9 @@ definePageMeta({
   <div>
     <section class="section">
       <div class="container is-max-desktop">
-        <div class="content">
-          <h1 class="title">Fire Trail Allgäu @ Immenstadt</h1>
+        <PageIntro title="Fire Trail Allgäu @ Immenstadt" />
 
+        <div class="content">
           <div class="notification is-info is-light">
             <p>
               Findet im <strong>Mai 2027</strong> in

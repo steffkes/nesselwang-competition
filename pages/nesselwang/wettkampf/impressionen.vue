@@ -50,10 +50,9 @@ onMounted(() => {
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 class="title">Der erste Eindruck zählt</h1>
-      <p class="subtitle">
-        Impressionen vom Wasserfallweg, der Bayernkurve & vom Ziel
-      </p>
+      <PageIntro title="Der erste Eindruck zählt"
+        >Impressionen vom Wasserfallweg, der Bayernkurve & vom Ziel</PageIntro
+      >
 
       <div class="notification is-info">
         <p>
@@ -138,7 +137,7 @@ swiper-slide {
   top: 0;
   z-index: 5;
   height: 100%;
-  width: 50vw;
+  width: 50%;
   font-size: 1000%;
   align-content: center;
 }

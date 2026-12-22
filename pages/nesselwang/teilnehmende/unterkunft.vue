@@ -12,8 +12,9 @@ useSeoMeta({
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 class="title">Wo du in Nesselwang unterkommst</h1>
-      <p class="subtitle">Direkt an der Wettkampf-Strecke ..</p>
+      <PageIntro title="Wo du in Nesselwang unterkommst"
+        >Direkt an der Wettkampf-Strecke ..</PageIntro
+      >
 
       <p class="title is-4 mt-6">Explorer Hotel Nesselwang</p>
       <p class="subtitle is-6">Übernachtung & Frühstück</p>

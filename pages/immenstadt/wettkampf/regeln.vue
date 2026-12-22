@@ -12,7 +12,7 @@ useSeoMeta({
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 id="regeln" class="title">Wettkampfregeln</h1>
+      <PageIntro id="regeln" title="Wettkampfregeln" />
 
       <div class="content">
         <div class="notification is-info is-light">
