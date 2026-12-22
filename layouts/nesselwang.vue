@@ -1,221 +1,51 @@
 <script setup>
-const { event, location, formattedDate, registration } =
-  await useNesselwangEvent();
-const { event: series } = await useGenericEvent();
+const { event, location } = await useNesselwangEvent();
 
-const activeModal = ref(false);
-const showNavigation = ref(false);
-
-useSeoMeta({
-  ogImage: event.url + "/og.jpg",
-  description: event.description + " @ " + formattedDate,
-});
-
-useHead({
-  // "$headline @ $location | Fire Trail Allgäu"
-  titleTemplate: (pageTitle) =>
-    [pageTitle ? `${pageTitle} @ ${location}` : location, series.name].join(
-      " | ",
-    ),
-  viewport: "width=device-width, initial-scale=1, maximum-scale=1",
-  charset: "utf-8",
-  meta: [
-    { property: "og:type", content: "website" },
-    { name: "twitter:card", content: "summary_large_image" },
-    { name: "apple-mobile-web-app-title", content: event.name },
-  ],
-  script: [
-    {
-      type: "application/ld+json",
-      children: JSON.stringify(event),
-    },
-  ],
-  link: [
-    {
-      rel: "icon",
-      type: "image/png",
-      href: "/favicon-96x96.png",
-      sizes: "96x96",
-    },
-    {
-      rel: "icon",
-      type: "image/svg+xml",
-      href: "/favicon.svg",
-    },
-    {
-      rel: "shortcut icon",
-      href: "/favicon.ico",
-    },
-    {
-      rel: "apple-touch-icon",
-      sizes: "180x180",
-      href: "/apple-touch-icon.png",
-    },
-    {
-      rel: "manifest",
-      href: "/site.webmanifest",
-    },
-  ],
-});
+const logos = "/nesselwang/images/partner";
+const partners = [
+  {
+    name: "Markt Nesselwang",
+    logo: `${logos}/markt-nesselwang.svg`,
+    class: "invert",
+  },
+  {
+    name: "Alpspitzbahn Nesselwang",
+    logo: `${logos}/alpspitzbahn-nesselwang.jpg`,
+  },
+  { name: "Sportheim Böck", logo: `${logos}/sportheim-boeck.png` },
+  { name: "Bergwacht Nesselwang", logo: `${logos}/bergwacht-nesselwang.png` },
+  { name: "Feuerwehr Nesselwang", logo: `${logos}/feuerwehr-nesselwang.png` },
+  { name: "Explorer Hotels", logo: `${logos}/explorer-hotels.svg` },
+  { name: "Schaeffler", logo: `${logos}/schaeffler.svg`, class: "reduced" },
+  { name: "KASK", logo: `${logos}/kask.svg` },
+];
 </script>
 
 <template>
-  <div>
-    <div
-      class="modal"
-      :class="{ 'is-active': activeModal }"
-      @click="activeModal = false"
-    >
-      <div class="modal-background"></div>
-      <div class="modal-content">
-        <p class="image">
-          <img :src="'/qr-code.svg'" />
-        </p>
-      </div>
-    </div>
-    <a
-      class="is-hidden-desktop"
-      @click="activeModal = true"
-      style="position: fixed; right: 0px; bottom: 0px"
-      ><img
-        :src="'/qr-code.svg'"
-        style="opacity: 0.1; height: 20px; margin: 10px"
-    /></a>
-
-    <section
-      style="
-        background-image: url(/nesselwang/images/hero.jpg);
-        background-size: cover;
-        background-position: 40% 60%;
-      "
-    >
-      <section class="section" style="min-height: 45vh">
-        <div class="container is-max-desktop">
-          <div class="columns">
-            <div class="column is-3 is-half-mobile">
-              <a href="/"
-                ><img
-                  src="/fire-trail-allgaeu-logo-white.svg"
-                  alt="Logo Fire Trail Allgäu"
-              /></a>
-            </div>
-          </div>
-        </div>
-      </section>
-      <HeaderTabs active="nesselwang" />
-    </section>
-
-    <section>
-      <div class="container is-max-desktop">
-        <nav class="navbar" role="navigation" aria-label="main navigation">
-          <div class="navbar-brand">
-            <a
-              @click="showNavigation = !showNavigation"
-              class="navbar-burger"
-              :class="{
-                'is-active': showNavigation,
-              }"
-              role="button"
-              aria-label="menu"
-              aria-expanded="false"
-            >
-              <span aria-hidden="true"></span>
-              <span aria-hidden="true"></span>
-              <span aria-hidden="true"></span>
-              <span aria-hidden="true"></span>
-            </a>
-          </div>
-
-          <div
-            class="navbar-menu"
-            :class="{ 'is-active': showNavigation, 'mb-6': showNavigation }"
-          >
-            <div class="navbar-start">
-              <a href="/nesselwang" class="navbar-item"> Startseite </a>
-
-              <div class="navbar-item has-dropdown is-hoverable">
-                <a class="navbar-link"> Wettkampf </a>
-
-                <div class="navbar-dropdown">
-                  <a href="/nesselwang/wettkampf/zeitplan" class="navbar-item">
-                    Zeitplan
-                  </a>
-                  <a href="/nesselwang/wettkampf/tickets" class="navbar-item">
-                    Tickets
-                  </a>
-                  <a
-                    href="/nesselwang/wettkampf/bestzeiten"
-                    class="navbar-item"
-                  >
-                    Bestzeiten
-                  </a>
-                  <a href="/nesselwang/wettkampf/regeln" class="navbar-item">
-                    Regeln
-                  </a>
-                  <a href="/nesselwang/wettkampf/strecke" class="navbar-item">
-                    Strecke
-                  </a>
-                  <a
-                    href="/nesselwang/wettkampf/impressionen"
-                    class="navbar-item"
-                  >
-                    Impressionen
-                  </a>
-                </div>
-              </div>
-
-              <div class="navbar-item has-dropdown is-hoverable">
-                <a class="navbar-link"> Teilnehmende </a>
-
-                <div class="navbar-dropdown">
-                  <a
-                    href="/nesselwang/teilnehmende/anfahrt"
-                    class="navbar-item"
-                  >
-                    Anfahrt
-                  </a>
-                  <a
-                    href="/nesselwang/teilnehmende/unterkunft"
-                    class="navbar-item"
-                  >
-                    Unterkunft
-                  </a>
-                  <a
-                    href="/nesselwang/teilnehmende/ausflugsziele"
-                    class="navbar-item"
-                  >
-                    Ausflugsziele
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <div class="navbar-end is-hidden-mobile">
-              <div class="navbar-item">
-                <div class="buttons">
-                  <a
-                    href="//my.raceresult.com/387452/results"
-                    class="button is-success"
-                    >Ergebnisse 2026</a
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
-        </nav>
-
-        <p class="has-text-centered is-hidden-tablet">
-          <a href="//my.raceresult.com/387452/results" class="button is-success"
-            >Ergebnisse 2026</a
-          >
-        </p>
-      </div>
-    </section>
-
+  <OrtLayout
+    :event="event"
+    :ort="location"
+    pfad="/nesselwang"
+    bild="/nesselwang/images/hero.jpg"
+    bild-position="40% 60%"
+    :button="{
+      to: '//my.raceresult.com/387452/results',
+      label: 'Ergebnisse 2026',
+    }"
+  >
     <slot />
 
-    <NesselwangPartnerGrid />
+    <template #partners>
+      <section class="section">
+        <div class="container is-max-desktop">
+          <h2 class="title is-4">Wir sagen Danke!</h2>
+          <p class="subtitle is-6">
+            Für die Unterstützung durch unsere Partner & Sponsoren
+          </p>
 
-    <CompetitionsFooter :event="event" name="Fire Trail Allgäu" />
-  </div>
+          <PartnerGrid :partners="partners" />
+        </div>
+      </section>
+    </template>
+  </OrtLayout>
 </template>
