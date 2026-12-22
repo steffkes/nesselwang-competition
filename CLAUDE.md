@@ -24,6 +24,7 @@ Ausnahme ist das bestehende Bild der Startseite: beide Orte nebeneinander, Logo 
 3. **Daten an einer Stelle.** Angaben zur ganzen Serie stehen in `event.js`, die der Orte in `event-nesselwang.js`
    und `event-immenstadt.js` (Datum, Ort, Preise unter `offers`, sobald sie feststehen). Seiten holen sie über `composables/useEvent.js`
    und rechnen nichts selbst nach. Die Navigation der Orte steht in `components/OrtLayout.vue`.
+   Die Tabs für den Ortswechsel stehen in `app.config.ts` (`hero.tabs`).
 4. **Texte** folgen dem Styleguide `../../eskalation-frankfurt/styleguide-kommunikation.md`.
 
 ## Komponenten

@@ -7,6 +7,10 @@ export default defineAppConfig({
       logo: "/fire-trail-allgaeu-logo-white.svg",
       // bewusst ohne Verlauf, gilt für beide Orte
       verlauf: { mobil: false, desktop: false },
+      tabs: [
+        { label: "Immenstadt", to: "/immenstadt" },
+        { label: "Nesselwang", to: "/nesselwang" },
+      ],
     },
   },
 });
