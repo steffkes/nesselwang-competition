@@ -1,5 +1,5 @@
 <!-- Gerüst der Ortsseiten: CompetitionsLayout aus dem Layer, dazu das, was bei allen
-     Orten gleich ist (Navigation, Seitentitel, Footer-Name). Verwendet in layouts/<ort>.vue.
+     Orten gleich ist (Ortswechsel, Navigation, Seitentitel, Footer-Name). Verwendet in layouts/<ort>.vue.
      Props: event (aus event-<ort>.js), ort (Name im Seitentitel), pfad ("/nesselwang"),
      bild + bildPosition (Bild-Spalte), button ({ to, label }, rechts in der Navigation)
      Slots: default (Seiteninhalt), partners -->
@@ -69,13 +69,16 @@ useHead(
     :navigation="navigation"
   >
     <template #hero>
-      <CompetitionsHero
-        :event="heroEvent"
-        :style="{
-          '--hero-bild': `url(${bild})`,
-          '--hero-position': bildPosition,
-        }"
-      />
+      <div class="ort-hero">
+        <CompetitionsHero
+          :event="heroEvent"
+          :style="{
+            '--hero-bild': `url(${bild})`,
+            '--hero-position': bildPosition,
+          }"
+        />
+        <OrtTabs :aktiv="pfad" />
+      </div>
     </template>
 
     <template v-if="button" #nav-end>
@@ -97,7 +100,39 @@ useHead(
 </template>
 
 <style scoped>
+.ort-hero {
+  position: relative;
+  height: 100%;
+}
 :deep(.hero-column .hero-image) {
   background-position: var(--hero-position);
+}
+/* mobil: Logo und Datum unten im Bild, über den Tabs (OrtTabs, 2.625rem hoch).
+   Das Logo lässt immer Platz fürs Datum, damit es an allen Orten gleich groß ist,
+   auch wenn ein Ort noch keins hat. */
+@media screen and (max-width: 1023px) {
+  .ort-hero :deep(.hero-brand) {
+    bottom: calc(1.5rem + 2.625rem);
+  }
+  .ort-hero :deep(.hero-logo) {
+    flex: none;
+    width: clamp(6rem, 100vw - 14.5rem, 220px);
+  }
+  /* leerer Rand unten in der Logo-Datei (15,5 % der Höhe), sonst sitzt es höher als das Datum */
+  .ort-hero :deep(.hero-logo img) {
+    transform: translateY(15.5%);
+  }
+}
+/* Desktop: Das Logo steht am Text (rechts im Bild), das Datum gegenüber auf gleicher Höhe.
+   Unter dem Logo ist damit Platz für die Tabs, auf Höhe des Seitentitels. */
+@media screen and (min-width: 1024px) {
+  .ort-hero {
+    --ort-tabs-oben: calc(3rem + 3.25rem + 3rem);
+  }
+  .ort-hero :deep(.hero-brand) {
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+  }
 }
 </style>
