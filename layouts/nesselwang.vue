@@ -49,3 +49,13 @@ const partners = [
     </template>
   </OrtLayout>
 </template>
+
+<style scoped>
+/* Das Logo von Markt Nesselwang ist weiß und wird für hellen Grund umgekehrt (invert,
+   PartnerGrid im Layer). Auf dunklem Grund bleibt es weiß, sonst Schwarz auf Schwarz. */
+@media (prefers-color-scheme: dark) {
+  :deep(.as-grid img.invert) {
+    filter: none;
+  }
+}
+</style>
