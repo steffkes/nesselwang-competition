@@ -8,7 +8,7 @@ const { event, location } = await useImmenstadtEvent();
     :ort="location"
     pfad="/immenstadt"
     bild="/immenstadt/images/hero.jpg"
-    bild-position="52% 60%"
+    bild-position="43% 60%"
     :button="{ to: '/immenstadt/anmeldung', label: 'Anmeldung' }"
   >
     <slot />
