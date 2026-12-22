@@ -215,7 +215,3 @@ useHead({
     <CompetitionsFooter :event="event" name="Fire Trail Allgäu" />
   </div>
 </template>
-
-<style>
-@import url("bulma");
-</style>

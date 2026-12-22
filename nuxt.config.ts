@@ -1,4 +1,11 @@
+import { existsSync } from "node:fs";
 import { event } from "./event.js";
+
+// Liegt der Layer lokal in layers/, lädt Nuxt ihn von selbst. Dann nicht
+// zusätzlich von GitHub holen, sonst ist alles doppelt registriert.
+const devLayer = existsSync(
+  new URL("./layers/competitions-layer", import.meta.url),
+);
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -7,7 +14,15 @@ export default defineNuxtConfig({
   features: {
     inlineStyles: false,
   },
-  extends: ["github:steffkes/competitions-layer"],
+  // install: Nuxt installiert die Abhängigkeiten des Layers (z. B. uqr)
+  extends: devLayer
+    ? []
+    : [
+        [
+          "github:steffkes/competitions-layer#competitions-template",
+          { install: true },
+        ],
+      ],
   modules: ["@nuxtjs/plausible", "nuxt-swiper"],
   plausible: {
     domain: new URL(event.url).hostname.replace(/^www\./, ""),
