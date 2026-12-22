@@ -1,7 +1,8 @@
 # Fire Trail Allgäu – Website
 
 Nuxt 3 + Bulma 1. Startseite als Gabel zu den beiden Orten (`pages/index.vue`, Layout `gabel` aus dem Layer), dazu die Unterseiten
-`pages/nesselwang/*` und `pages/immenstadt/*` mit eigenem Layout (`layouts/nesselwang.vue`, `layouts/immenstadt.vue`).
+`pages/nesselwang/*` und `pages/immenstadt/*`. Deren Layouts (`layouts/nesselwang.vue`, `layouts/immenstadt.vue`) enthalten nur,
+was je Ort anders ist (Bild, Button, Partner). Das Gemeinsame steht in `components/OrtLayout.vue`, das auf `CompetitionsLayout` aus dem Layer aufsetzt.
 Dev-Server nur über Docker: `docker compose up app` → Port 5900. Kein npm/node auf dem Host.
 Gerüst und Bausteine kommen aus dem [Competitions-Layer](https://github.com/steffkes/competitions-layer/tree/competitions-template)
 (Branch `competitions-template`), Anleitung in dessen README. Liegt er lokal unter `layers/competitions-layer`,
@@ -22,7 +23,7 @@ Ausnahme ist das bestehende Bild der Startseite: beide Orte nebeneinander, Logo 
    in der Komponente. Akzentfarbe über `--bulma-primary`, nicht als fester Farbwert.
 3. **Daten an einer Stelle.** Angaben zur ganzen Serie stehen in `event.js`, die der Orte in `event-nesselwang.js`
    und `event-immenstadt.js` (Datum, Ort, Preise unter `offers`, sobald sie feststehen). Seiten holen sie über `composables/useEvent.js`
-   und rechnen nichts selbst nach. Die Navigation der Orte steht in `layouts/nesselwang.vue` und `layouts/immenstadt.vue`.
+   und rechnen nichts selbst nach. Die Navigation der Orte steht in `components/OrtLayout.vue`.
 4. **Texte** folgen dem Styleguide `../../eskalation-frankfurt/styleguide-kommunikation.md`.
 
 ## Komponenten
