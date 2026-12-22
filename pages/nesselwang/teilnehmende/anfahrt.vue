@@ -17,61 +17,51 @@ useSeoMeta({
       <div class="content">
         <h3>Freitag</h3>
 
-        <div class="columns">
-          <div class="column is-6 is-offset-6">
-            <p class="mb-1">
-              <strong>Abends</strong>: Pasta-Party & Startnummern
-            </p>
-            <p>
-              <a href="https://maps.app.goo.gl/7hoJtU971vW1Dr3v5">
-                Gerätehaus Freiwillige Feuerwehr Nesselwang<br />
-                An der Riese 27, 87484 Nesselwang
-              </a>
-            </p>
-          </div>
-        </div>
+        <p>
+          <strong>Abends</strong>: Pasta-Party & Startnummern<br />
+          <a href="https://maps.app.goo.gl/7hoJtU971vW1Dr3v5">
+            Gerätehaus Freiwillige Feuerwehr Nesselwang<br />
+            An der Riese 27, 87484 Nesselwang
+          </a>
+        </p>
 
         <h3>Samstag</h3>
 
         <div class="columns">
-          <div class="column">
-            <p class="mb-1">
-              <strong>Morgens</strong>: Parken für den Wettkampf
-            </p>
+          <div class="column is-narrow">
             <p>
+              <strong>Morgens</strong>: Parken für den Wettkampf<br />
               <a href="https://maps.app.goo.gl/JRcaDuA2LbCFgN3e6">
                 Parkplatz Firma Endress+Hauser<br />
                 Obere Wank 1, 87484 Nesselwang
               </a>
             </p>
-
-            <div class="notification is-warning">
+          </div>
+          <div class="column">
+            <div class="notification is-warning px-4 py-3">
               <p>
-                <strong
-                  >Der Parkplatz der Alpspitzbahn wird bitte nicht für den
-                  Wettkampf benutzt.</strong
-                >
-
-                Ihr dürft am Samstag kostenlos mit der Bahn fahren. Haltet im
-                Gegenzug bitte die Parkplätze direkt an der Bahn für die
-                zahlenden Gäste frei.
+                <strong>Bitte nicht an der Alpspitzbahn parken.</strong>
+                Die Plätze dort sind für zahlende Gäste, dafür fahrt ihr am
+                Samstag kostenlos mit der Bahn.
               </p>
             </div>
           </div>
-          <div class="column">
-            <p class="mb-1"><strong>Abends</strong>: Grill-Party</p>
-            <p>
-              <a href="https://maps.app.goo.gl/7hoJtU971vW1Dr3v5">
-                Gerätehaus Freiwillige Feuerwehr Nesselwang<br />
-                An der Riese 27, 87484 Nesselwang
-              </a>
-            </p>
-          </div>
         </div>
+
+        <p>
+          <strong>Abends</strong>: Grill-Party<br />
+          <a href="https://maps.app.goo.gl/7hoJtU971vW1Dr3v5">
+            Gerätehaus Freiwillige Feuerwehr Nesselwang<br />
+            An der Riese 27, 87484 Nesselwang
+          </a>
+        </p>
       </div>
 
       <figure class="image">
-        <img src="/nesselwang/images/lageplan.svg" />
+        <img
+          src="/nesselwang/images/lageplan.svg"
+          alt="Lageplan: Feuerwehr, Start am Explorer Hotel und Parkplatz Obere Wank mit Fußweg zum Start"
+        />
       </figure>
       <p>
         <a
